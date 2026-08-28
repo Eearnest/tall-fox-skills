@@ -1,6 +1,6 @@
 # 🦊 Tall Fox Skills — IronClaw Agent Skill Pack
 
-A production-ready skill pack for [IronClaw](https://ironclaw.com) agents built by [@Eearnest](https://github.com/Eearnest) — covering trading, research, market analysis, DeFi, community tools, and more.
+A production-ready skill pack for [IronClaw](https://ironclaw.com) agents built by [@Eearnest](https://github.com/Eearnest) contributed to by [@Idoket] (https://github.com/Idoket) — covering trading, research, market analysis, DeFi, community tools, and more.
 
 > **43 skills. 2 tool proposals. 1 community bot.**
 > Built for the NEAR ecosystem. Open to everyone.
